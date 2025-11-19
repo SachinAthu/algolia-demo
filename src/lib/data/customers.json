@@ -1,0 +1,102 @@
+[
+  {
+    "customerId": "cust_001",
+    "name": "Acme Corporation",
+    "email": "contact@acmecorp.com"
+  },
+  {
+    "customerId": "cust_002",
+    "name": "TechVision Solutions",
+    "email": "info@techvision.com"
+  },
+  {
+    "customerId": "cust_003",
+    "name": "Global Enterprises",
+    "email": "sales@globalent.com"
+  },
+  {
+    "customerId": "cust_004",
+    "name": "DataFlow Systems",
+    "email": "support@dataflow.com"
+  },
+  {
+    "customerId": "cust_005",
+    "name": "Premier Logistics",
+    "email": "orders@premierlog.com"
+  },
+  {
+    "customerId": "cust_006",
+    "name": "AutoCare Services",
+    "email": "service@autocare.com"
+  },
+  {
+    "customerId": "cust_007",
+    "name": "Brightside Academy",
+    "email": "admin@brightside.edu"
+  },
+  {
+    "customerId": "cust_008",
+    "name": "Marketing Plus Agency",
+    "email": "hello@marketingplus.com"
+  },
+  {
+    "customerId": "cust_009",
+    "name": "FreshBite Catering",
+    "email": "bookings@freshbite.com"
+  },
+  {
+    "customerId": "cust_010",
+    "name": "HealthFirst Medical",
+    "email": "procurement@healthfirst.com"
+  },
+  {
+    "customerId": "cust_011",
+    "name": "BuildRight Construction",
+    "email": "projects@buildright.com"
+  },
+  {
+    "customerId": "cust_012",
+    "name": "Creative Textiles Co",
+    "email": "orders@creativetextiles.com"
+  },
+  {
+    "customerId": "cust_013",
+    "name": "FitZone Wellness",
+    "email": "info@fitzone.com"
+  },
+  {
+    "customerId": "cust_014",
+    "name": "RetailHub Stores",
+    "email": "purchasing@retailhub.com"
+  },
+  {
+    "customerId": "cust_015",
+    "name": "GreenScape Gardens",
+    "email": "contact@greenscape.com"
+  },
+  {
+    "customerId": "cust_016",
+    "name": "Pixel Perfect Studios",
+    "email": "studio@pixelperfect.com"
+  },
+  {
+    "customerId": "cust_017",
+    "name": "Harmony Music School",
+    "email": "info@harmonymusic.com"
+  },
+  {
+    "customerId": "cust_018",
+    "name": "PetCare Veterinary",
+    "email": "clinic@petcare.com"
+  },
+  {
+    "customerId": "cust_019",
+    "name": "Golden Crust Bakery",
+    "email": "orders@goldencrust.com"
+  },
+  {
+    "customerId": "cust_020",
+    "name": "Elegant Jewelers",
+    "email": "sales@elegantjewelers.com"
+  }
+]

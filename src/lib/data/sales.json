@@ -1,0 +1,2920 @@
+[
+  {
+    "id": "sale_001",
+    "invoiceNo": "INV-2024-001",
+    "customerId": "cust_001",
+    "description": "Monthly office supplies order",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 5,
+        "price": 25.99,
+        "total": 129.95
+      },
+      {
+        "itemId": "item_002",
+        "quantity": 10,
+        "price": 15.5,
+        "total": 155
+      }
+    ],
+    "discount": 14.25,
+    "total": 284.95,
+    "finalPrice": 270.7,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_002",
+    "invoiceNo": "INV-2024-002",
+    "customerId": "cust_002",
+    "description": "Electronics purchase",
+    "items": [
+      {
+        "itemId": "item_003",
+        "quantity": 2,
+        "price": 299.99,
+        "total": 599.98
+      },
+      {
+        "itemId": "item_004",
+        "quantity": 3,
+        "price": 45,
+        "total": 135
+      }
+    ],
+    "discount": 36.75,
+    "total": 734.98,
+    "finalPrice": 698.23,
+    "createdAt": "2024-01-16T14:20:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_003",
+    "invoiceNo": "INV-2024-003",
+    "customerId": "cust_003",
+    "description": "Furniture order for new office",
+    "items": [
+      {
+        "itemId": "item_005",
+        "quantity": 4,
+        "price": 450,
+        "total": 1800
+      },
+      {
+        "itemId": "item_006",
+        "quantity": 4,
+        "price": 120,
+        "total": 480
+      },
+      {
+        "itemId": "item_007",
+        "quantity": 1,
+        "price": 800,
+        "total": 800
+      }
+    ],
+    "discount": 154,
+    "total": 3080,
+    "finalPrice": 2926,
+    "createdAt": "2024-01-18T09:15:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_004",
+    "invoiceNo": "INV-2024-004",
+    "customerId": "cust_001",
+    "description": "Printer supplies and paper",
+    "items": [
+      {
+        "itemId": "item_008",
+        "quantity": 20,
+        "price": 12.99,
+        "total": 259.8
+      },
+      {
+        "itemId": "item_009",
+        "quantity": 5,
+        "price": 85,
+        "total": 425
+      }
+    ],
+    "discount": 34.24,
+    "total": 684.8,
+    "finalPrice": 650.56,
+    "createdAt": "2024-01-20T16:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_005",
+    "invoiceNo": "INV-2024-005",
+    "customerId": "cust_004",
+    "description": "Software licenses",
+    "items": [
+      {
+        "itemId": "item_010",
+        "quantity": 10,
+        "price": 199.99,
+        "total": 1999.9
+      }
+    ],
+    "discount": 99.99,
+    "total": 1999.9,
+    "finalPrice": 1899.91,
+    "createdAt": "2024-01-22T11:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_006",
+    "invoiceNo": "INV-2024-006",
+    "customerId": "cust_005",
+    "description": "Bulk stationery order",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 50,
+        "price": 25.99,
+        "total": 1299.5
+      },
+      {
+        "itemId": "item_011",
+        "quantity": 100,
+        "price": 3.5,
+        "total": 350
+      },
+      {
+        "itemId": "item_012",
+        "quantity": 30,
+        "price": 8.99,
+        "total": 269.7
+      }
+    ],
+    "discount": 96,
+    "total": 1919.2,
+    "finalPrice": 1823.2,
+    "createdAt": "2024-01-25T13:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_007",
+    "invoiceNo": "INV-2024-007",
+    "customerId": "cust_006",
+    "description": "Computer accessories",
+    "items": [
+      {
+        "itemId": "item_013",
+        "quantity": 15,
+        "price": 29.99,
+        "total": 449.85
+      },
+      {
+        "itemId": "item_014",
+        "quantity": 15,
+        "price": 19.99,
+        "total": 299.85
+      },
+      {
+        "itemId": "item_015",
+        "quantity": 10,
+        "price": 89.99,
+        "total": 899.9
+      }
+    ],
+    "discount": 82.48,
+    "total": 1649.6,
+    "finalPrice": 1567.12,
+    "createdAt": "2024-01-28T10:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_008",
+    "invoiceNo": "INV-2024-008",
+    "customerId": "cust_002",
+    "description": "Network equipment",
+    "items": [
+      {
+        "itemId": "item_016",
+        "quantity": 3,
+        "price": 350,
+        "total": 1050
+      },
+      {
+        "itemId": "item_017",
+        "quantity": 20,
+        "price": 15.99,
+        "total": 319.8
+      }
+    ],
+    "discount": 68.49,
+    "total": 1369.8,
+    "finalPrice": 1301.31,
+    "createdAt": "2024-02-01T15:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_009",
+    "invoiceNo": "INV-2024-009",
+    "customerId": "cust_007",
+    "description": "Conference room setup",
+    "items": [
+      {
+        "itemId": "item_018",
+        "quantity": 1,
+        "price": 1200,
+        "total": 1200
+      },
+      {
+        "itemId": "item_019",
+        "quantity": 2,
+        "price": 450,
+        "total": 900
+      },
+      {
+        "itemId": "item_020",
+        "quantity": 12,
+        "price": 75,
+        "total": 900
+      }
+    ],
+    "discount": 150,
+    "total": 3000,
+    "finalPrice": 2850,
+    "createdAt": "2024-02-03T09:45:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_010",
+    "invoiceNo": "INV-2024-010",
+    "customerId": "cust_003",
+    "description": "Office cleaning supplies",
+    "items": [
+      {
+        "itemId": "item_021",
+        "quantity": 10,
+        "price": 22.5,
+        "total": 225
+      },
+      {
+        "itemId": "item_022",
+        "quantity": 20,
+        "price": 8.99,
+        "total": 179.8
+      },
+      {
+        "itemId": "item_023",
+        "quantity": 5,
+        "price": 45,
+        "total": 225
+      }
+    ],
+    "discount": 31.49,
+    "total": 629.8,
+    "finalPrice": 598.31,
+    "createdAt": "2024-02-05T14:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_011",
+    "invoiceNo": "INV-2024-011",
+    "customerId": "cust_008",
+    "description": "Marketing materials",
+    "items": [
+      {
+        "itemId": "item_024",
+        "quantity": 500,
+        "price": 2.5,
+        "total": 1250
+      },
+      {
+        "itemId": "item_025",
+        "quantity": 1000,
+        "price": 0.85,
+        "total": 850
+      }
+    ],
+    "discount": 105,
+    "total": 2100,
+    "finalPrice": 1995,
+    "createdAt": "2024-02-08T11:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_012",
+    "invoiceNo": "INV-2024-012",
+    "customerId": "cust_004",
+    "description": "Server hardware upgrade",
+    "items": [
+      {
+        "itemId": "item_026",
+        "quantity": 2,
+        "price": 2500,
+        "total": 5000
+      },
+      {
+        "itemId": "item_027",
+        "quantity": 8,
+        "price": 180,
+        "total": 1440
+      }
+    ],
+    "discount": 322,
+    "total": 6440,
+    "finalPrice": 6118,
+    "createdAt": "2024-02-10T16:20:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_013",
+    "invoiceNo": "INV-2024-013",
+    "customerId": "cust_009",
+    "description": "Break room supplies",
+    "items": [
+      {
+        "itemId": "item_028",
+        "quantity": 1,
+        "price": 450,
+        "total": 450
+      },
+      {
+        "itemId": "item_029",
+        "quantity": 5,
+        "price": 35,
+        "total": 175
+      },
+      {
+        "itemId": "item_030",
+        "quantity": 10,
+        "price": 12.99,
+        "total": 129.9
+      }
+    ],
+    "discount": 37.75,
+    "total": 754.9,
+    "finalPrice": 717.15,
+    "createdAt": "2024-02-12T10:30:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_014",
+    "invoiceNo": "INV-2024-014",
+    "customerId": "cust_001",
+    "description": "Monthly supplies replenishment",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 8,
+        "price": 25.99,
+        "total": 207.92
+      },
+      {
+        "itemId": "item_008",
+        "quantity": 15,
+        "price": 12.99,
+        "total": 194.85
+      },
+      {
+        "itemId": "item_011",
+        "quantity": 50,
+        "price": 3.5,
+        "total": 175
+      }
+    ],
+    "discount": 28.89,
+    "total": 577.77,
+    "finalPrice": 548.88,
+    "createdAt": "2024-02-15T13:45:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_015",
+    "invoiceNo": "INV-2024-015",
+    "customerId": "cust_010",
+    "description": "Audio visual equipment",
+    "items": [
+      {
+        "itemId": "item_031",
+        "quantity": 3,
+        "price": 899.99,
+        "total": 2699.97
+      },
+      {
+        "itemId": "item_032",
+        "quantity": 5,
+        "price": 120,
+        "total": 600
+      }
+    ],
+    "discount": 165,
+    "total": 3299.97,
+    "finalPrice": 3134.97,
+    "createdAt": "2024-02-18T09:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_016",
+    "invoiceNo": "INV-2024-016",
+    "customerId": "cust_005",
+    "description": "Packaging materials",
+    "items": [
+      {
+        "itemId": "item_033",
+        "quantity": 100,
+        "price": 5.99,
+        "total": 599
+      },
+      {
+        "itemId": "item_034",
+        "quantity": 50,
+        "price": 8.5,
+        "total": 425
+      },
+      {
+        "itemId": "item_035",
+        "quantity": 200,
+        "price": 1.25,
+        "total": 250
+      }
+    ],
+    "discount": 63.7,
+    "total": 1274,
+    "finalPrice": 1210.3,
+    "createdAt": "2024-02-20T15:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_017",
+    "invoiceNo": "INV-2024-017",
+    "customerId": "cust_006",
+    "description": "Security systems",
+    "items": [
+      {
+        "itemId": "item_036",
+        "quantity": 8,
+        "price": 250,
+        "total": 2000
+      },
+      {
+        "itemId": "item_037",
+        "quantity": 1,
+        "price": 1500,
+        "total": 1500
+      }
+    ],
+    "discount": 175,
+    "total": 3500,
+    "finalPrice": 3325,
+    "createdAt": "2024-02-22T11:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_018",
+    "invoiceNo": "INV-2024-018",
+    "customerId": "cust_011",
+    "description": "Industrial tools",
+    "items": [
+      {
+        "itemId": "item_038",
+        "quantity": 5,
+        "price": 350,
+        "total": 1750
+      },
+      {
+        "itemId": "item_039",
+        "quantity": 10,
+        "price": 85,
+        "total": 850
+      },
+      {
+        "itemId": "item_040",
+        "quantity": 20,
+        "price": 45.5,
+        "total": 910
+      }
+    ],
+    "discount": 176,
+    "total": 3510,
+    "finalPrice": 3334,
+    "createdAt": "2024-02-25T14:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_019",
+    "invoiceNo": "INV-2024-019",
+    "customerId": "cust_002",
+    "description": "Mobile devices",
+    "items": [
+      {
+        "itemId": "item_041",
+        "quantity": 12,
+        "price": 599.99,
+        "total": 7199.88
+      },
+      {
+        "itemId": "item_042",
+        "quantity": 12,
+        "price": 45,
+        "total": 540
+      }
+    ],
+    "discount": 387,
+    "total": 7739.88,
+    "finalPrice": 7352.88,
+    "createdAt": "2024-02-28T10:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_020",
+    "invoiceNo": "INV-2024-020",
+    "customerId": "cust_007",
+    "description": "Laboratory equipment",
+    "items": [
+      {
+        "itemId": "item_043",
+        "quantity": 3,
+        "price": 1200,
+        "total": 3600
+      },
+      {
+        "itemId": "item_044",
+        "quantity": 10,
+        "price": 150,
+        "total": 1500
+      }
+    ],
+    "discount": 255,
+    "total": 5100,
+    "finalPrice": 4845,
+    "createdAt": "2024-03-01T16:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_021",
+    "invoiceNo": "INV-2024-021",
+    "customerId": "cust_012",
+    "description": "Textiles and fabrics",
+    "items": [
+      {
+        "itemId": "item_045",
+        "quantity": 50,
+        "price": 25,
+        "total": 1250
+      },
+      {
+        "itemId": "item_046",
+        "quantity": 30,
+        "price": 35,
+        "total": 1050
+      }
+    ],
+    "discount": 115,
+    "total": 2300,
+    "finalPrice": 2185,
+    "createdAt": "2024-03-04T09:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_022",
+    "invoiceNo": "INV-2024-022",
+    "customerId": "cust_003",
+    "description": "Ergonomic office furniture",
+    "items": [
+      {
+        "itemId": "item_047",
+        "quantity": 15,
+        "price": 280,
+        "total": 4200
+      },
+      {
+        "itemId": "item_048",
+        "quantity": 15,
+        "price": 150,
+        "total": 2250
+      }
+    ],
+    "discount": 322.5,
+    "total": 6450,
+    "finalPrice": 6127.5,
+    "createdAt": "2024-03-06T13:20:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_023",
+    "invoiceNo": "INV-2024-023",
+    "customerId": "cust_008",
+    "description": "Digital signage",
+    "items": [
+      {
+        "itemId": "item_049",
+        "quantity": 6,
+        "price": 750,
+        "total": 4500
+      },
+      {
+        "itemId": "item_050",
+        "quantity": 6,
+        "price": 200,
+        "total": 1200
+      }
+    ],
+    "discount": 285,
+    "total": 5700,
+    "finalPrice": 5415,
+    "createdAt": "2024-03-08T11:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_024",
+    "invoiceNo": "INV-2024-024",
+    "customerId": "cust_013",
+    "description": "Fitness equipment",
+    "items": [
+      {
+        "itemId": "item_051",
+        "quantity": 4,
+        "price": 1200,
+        "total": 4800
+      },
+      {
+        "itemId": "item_052",
+        "quantity": 10,
+        "price": 85,
+        "total": 850
+      },
+      {
+        "itemId": "item_053",
+        "quantity": 20,
+        "price": 25,
+        "total": 500
+      }
+    ],
+    "discount": 307.5,
+    "total": 6150,
+    "finalPrice": 5842.5,
+    "createdAt": "2024-03-10T15:45:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_025",
+    "invoiceNo": "INV-2024-025",
+    "customerId": "cust_004",
+    "description": "Cloud services subscription",
+    "items": [
+      {
+        "itemId": "item_054",
+        "quantity": 1,
+        "price": 2999,
+        "total": 2999
+      }
+    ],
+    "discount": 150,
+    "total": 2999,
+    "finalPrice": 2849,
+    "createdAt": "2024-03-12T10:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_026",
+    "invoiceNo": "INV-2024-026",
+    "customerId": "cust_001",
+    "description": "Monthly office supplies",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 6,
+        "price": 25.99,
+        "total": 155.94
+      },
+      {
+        "itemId": "item_002",
+        "quantity": 12,
+        "price": 15.5,
+        "total": 186
+      },
+      {
+        "itemId": "item_011",
+        "quantity": 75,
+        "price": 3.5,
+        "total": 262.5
+      }
+    ],
+    "discount": 30.22,
+    "total": 604.44,
+    "finalPrice": 574.22,
+    "createdAt": "2024-03-15T14:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_027",
+    "invoiceNo": "INV-2024-027",
+    "customerId": "cust_014",
+    "description": "Point of sale systems",
+    "items": [
+      {
+        "itemId": "item_055",
+        "quantity": 5,
+        "price": 850,
+        "total": 4250
+      },
+      {
+        "itemId": "item_056",
+        "quantity": 5,
+        "price": 120,
+        "total": 600
+      },
+      {
+        "itemId": "item_057",
+        "quantity": 2,
+        "price": 350,
+        "total": 700
+      }
+    ],
+    "discount": 277.5,
+    "total": 5550,
+    "finalPrice": 5272.5,
+    "createdAt": "2024-03-18T09:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_028",
+    "invoiceNo": "INV-2024-028",
+    "customerId": "cust_009",
+    "description": "Kitchenware for cafeteria",
+    "items": [
+      {
+        "itemId": "item_058",
+        "quantity": 50,
+        "price": 8.99,
+        "total": 449.5
+      },
+      {
+        "itemId": "item_059",
+        "quantity": 30,
+        "price": 15,
+        "total": 450
+      },
+      {
+        "itemId": "item_060",
+        "quantity": 100,
+        "price": 2.5,
+        "total": 250
+      }
+    ],
+    "discount": 57.48,
+    "total": 1149.5,
+    "finalPrice": 1092.02,
+    "createdAt": "2024-03-20T16:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_029",
+    "invoiceNo": "INV-2024-029",
+    "customerId": "cust_005",
+    "description": "Warehouse shelving",
+    "items": [
+      {
+        "itemId": "item_061",
+        "quantity": 20,
+        "price": 450,
+        "total": 9000
+      },
+      {
+        "itemId": "item_062",
+        "quantity": 40,
+        "price": 85,
+        "total": 3400
+      }
+    ],
+    "discount": 620,
+    "total": 12400,
+    "finalPrice": 11780,
+    "createdAt": "2024-03-22T11:45:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_030",
+    "invoiceNo": "INV-2024-030",
+    "customerId": "cust_010",
+    "description": "Medical supplies",
+    "items": [
+      {
+        "itemId": "item_063",
+        "quantity": 100,
+        "price": 12.5,
+        "total": 1250
+      },
+      {
+        "itemId": "item_064",
+        "quantity": 50,
+        "price": 25,
+        "total": 1250
+      },
+      {
+        "itemId": "item_065",
+        "quantity": 20,
+        "price": 75,
+        "total": 1500
+      }
+    ],
+    "discount": 200,
+    "total": 4000,
+    "finalPrice": 3800,
+    "createdAt": "2024-03-25T13:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_031",
+    "invoiceNo": "INV-2024-031",
+    "customerId": "cust_006",
+    "description": "Automotive parts",
+    "items": [
+      {
+        "itemId": "item_066",
+        "quantity": 8,
+        "price": 180,
+        "total": 1440
+      },
+      {
+        "itemId": "item_067",
+        "quantity": 4,
+        "price": 450,
+        "total": 1800
+      }
+    ],
+    "discount": 162,
+    "total": 3240,
+    "finalPrice": 3078,
+    "createdAt": "2024-03-28T10:30:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_032",
+    "invoiceNo": "INV-2024-032",
+    "customerId": "cust_011",
+    "description": "Construction materials",
+    "items": [
+      {
+        "itemId": "item_068",
+        "quantity": 100,
+        "price": 15,
+        "total": 1500
+      },
+      {
+        "itemId": "item_069",
+        "quantity": 50,
+        "price": 35,
+        "total": 1750
+      },
+      {
+        "itemId": "item_070",
+        "quantity": 25,
+        "price": 80,
+        "total": 2000
+      }
+    ],
+    "discount": 262.5,
+    "total": 5250,
+    "finalPrice": 4987.5,
+    "createdAt": "2024-04-01T15:20:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_033",
+    "invoiceNo": "INV-2024-033",
+    "customerId": "cust_015",
+    "description": "Landscaping equipment",
+    "items": [
+      {
+        "itemId": "item_071",
+        "quantity": 3,
+        "price": 850,
+        "total": 2550
+      },
+      {
+        "itemId": "item_072",
+        "quantity": 5,
+        "price": 350,
+        "total": 1750
+      },
+      {
+        "itemId": "item_073",
+        "quantity": 10,
+        "price": 45,
+        "total": 450
+      }
+    ],
+    "discount": 237.5,
+    "total": 4750,
+    "finalPrice": 4512.5,
+    "createdAt": "2024-04-03T09:15:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_034",
+    "invoiceNo": "INV-2024-034",
+    "customerId": "cust_002",
+    "description": "Gaming accessories",
+    "items": [
+      {
+        "itemId": "item_074",
+        "quantity": 20,
+        "price": 89.99,
+        "total": 1799.8
+      },
+      {
+        "itemId": "item_075",
+        "quantity": 20,
+        "price": 45,
+        "total": 900
+      },
+      {
+        "itemId": "item_076",
+        "quantity": 10,
+        "price": 120,
+        "total": 1200
+      }
+    ],
+    "discount": 194.98,
+    "total": 3899.8,
+    "finalPrice": 3704.82,
+    "createdAt": "2024-04-05T14:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_035",
+    "invoiceNo": "INV-2024-035",
+    "customerId": "cust_012",
+    "description": "Craft supplies",
+    "items": [
+      {
+        "itemId": "item_077",
+        "quantity": 50,
+        "price": 12.5,
+        "total": 625
+      },
+      {
+        "itemId": "item_078",
+        "quantity": 100,
+        "price": 3.99,
+        "total": 399
+      },
+      {
+        "itemId": "item_079",
+        "quantity": 30,
+        "price": 18,
+        "total": 540
+      }
+    ],
+    "discount": 78.2,
+    "total": 1564,
+    "finalPrice": 1485.8,
+    "createdAt": "2024-04-08T11:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_036",
+    "invoiceNo": "INV-2024-036",
+    "customerId": "cust_007",
+    "description": "Educational materials",
+    "items": [
+      {
+        "itemId": "item_080",
+        "quantity": 40,
+        "price": 35,
+        "total": 1400
+      },
+      {
+        "itemId": "item_081",
+        "quantity": 25,
+        "price": 55,
+        "total": 1375
+      },
+      {
+        "itemId": "item_082",
+        "quantity": 100,
+        "price": 8.5,
+        "total": 850
+      }
+    ],
+    "discount": 181.25,
+    "total": 3625,
+    "finalPrice": 3443.75,
+    "createdAt": "2024-04-10T16:45:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_037",
+    "invoiceNo": "INV-2024-037",
+    "customerId": "cust_003",
+    "description": "Office renovation materials",
+    "items": [
+      {
+        "itemId": "item_083",
+        "quantity": 30,
+        "price": 95,
+        "total": 2850
+      },
+      {
+        "itemId": "item_084",
+        "quantity": 50,
+        "price": 25,
+        "total": 1250
+      },
+      {
+        "itemId": "item_085",
+        "quantity": 10,
+        "price": 350,
+        "total": 3500
+      }
+    ],
+    "discount": 380,
+    "total": 7600,
+    "finalPrice": 7220,
+    "createdAt": "2024-04-12T10:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_038",
+    "invoiceNo": "INV-2024-038",
+    "customerId": "cust_001",
+    "description": "Monthly supplies April",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 7,
+        "price": 25.99,
+        "total": 181.93
+      },
+      {
+        "itemId": "item_008",
+        "quantity": 18,
+        "price": 12.99,
+        "total": 233.82
+      },
+      {
+        "itemId": "item_012",
+        "quantity": 25,
+        "price": 8.99,
+        "total": 224.75
+      }
+    ],
+    "discount": 32.03,
+    "total": 640.5,
+    "finalPrice": 608.47,
+    "createdAt": "2024-04-15T13:15:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_039",
+    "invoiceNo": "INV-2024-039",
+    "customerId": "cust_013",
+    "description": "Sports equipment",
+    "items": [
+      {
+        "itemId": "item_086",
+        "quantity": 15,
+        "price": 125,
+        "total": 1875
+      },
+      {
+        "itemId": "item_087",
+        "quantity": 30,
+        "price": 35,
+        "total": 1050
+      }
+    ],
+    "discount": 146.25,
+    "total": 2925,
+    "finalPrice": 2778.75,
+    "createdAt": "2024-04-18T15:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_040",
+    "invoiceNo": "INV-2024-040",
+    "customerId": "cust_008",
+    "description": "Promotional items",
+    "items": [
+      {
+        "itemId": "item_088",
+        "quantity": 500,
+        "price": 3.5,
+        "total": 1750
+      },
+      {
+        "itemId": "item_089",
+        "quantity": 1000,
+        "price": 1.25,
+        "total": 1250
+      },
+      {
+        "itemId": "item_090",
+        "quantity": 200,
+        "price": 8,
+        "total": 1600
+      }
+    ],
+    "discount": 230,
+    "total": 4600,
+    "finalPrice": 4370,
+    "createdAt": "2024-04-20T09:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_041",
+    "invoiceNo": "INV-2024-041",
+    "customerId": "cust_016",
+    "description": "Photography equipment",
+    "items": [
+      {
+        "itemId": "item_091",
+        "quantity": 2,
+        "price": 1800,
+        "total": 3600
+      },
+      {
+        "itemId": "item_092",
+        "quantity": 3,
+        "price": 450,
+        "total": 1350
+      },
+      {
+        "itemId": "item_093",
+        "quantity": 5,
+        "price": 280,
+        "total": 1400
+      }
+    ],
+    "discount": 317.5,
+    "total": 6350,
+    "finalPrice": 6032.5,
+    "createdAt": "2024-04-22T14:20:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_042",
+    "invoiceNo": "INV-2024-042",
+    "customerId": "cust_004",
+    "description": "Database software licenses",
+    "items": [
+      {
+        "itemId": "item_094",
+        "quantity": 20,
+        "price": 350,
+        "total": 7000
+      }
+    ],
+    "discount": 350,
+    "total": 7000,
+    "finalPrice": 6650,
+    "createdAt": "2024-04-25T11:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_043",
+    "invoiceNo": "INV-2024-043",
+    "customerId": "cust_014",
+    "description": "Retail display fixtures",
+    "items": [
+      {
+        "itemId": "item_095",
+        "quantity": 12,
+        "price": 280,
+        "total": 3360
+      },
+      {
+        "itemId": "item_096",
+        "quantity": 20,
+        "price": 95,
+        "total": 1900
+      }
+    ],
+    "discount": 263,
+    "total": 5260,
+    "finalPrice": 4997,
+    "createdAt": "2024-04-28T16:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_044",
+    "invoiceNo": "INV-2024-044",
+    "customerId": "cust_009",
+    "description": "Catering equipment",
+    "items": [
+      {
+        "itemId": "item_097",
+        "quantity": 2,
+        "price": 1500,
+        "total": 3000
+      },
+      {
+        "itemId": "item_098",
+        "quantity": 3,
+        "price": 850,
+        "total": 2550
+      },
+      {
+        "itemId": "item_099",
+        "quantity": 10,
+        "price": 120,
+        "total": 1200
+      }
+    ],
+    "discount": 337.5,
+    "total": 6750,
+    "finalPrice": 6412.5,
+    "createdAt": "2024-05-01T10:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_045",
+    "invoiceNo": "INV-2024-045",
+    "customerId": "cust_005",
+    "description": "Shipping supplies",
+    "items": [
+      {
+        "itemId": "item_033",
+        "quantity": 150,
+        "price": 5.99,
+        "total": 898.5
+      },
+      {
+        "itemId": "item_034",
+        "quantity": 80,
+        "price": 8.5,
+        "total": 680
+      },
+      {
+        "itemId": "item_100",
+        "quantity": 50,
+        "price": 15,
+        "total": 750
+      }
+    ],
+    "discount": 116.43,
+    "total": 2328.5,
+    "finalPrice": 2212.07,
+    "createdAt": "2024-05-03T13:45:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_046",
+    "invoiceNo": "INV-2024-046",
+    "customerId": "cust_017",
+    "description": "Music instruments",
+    "items": [
+      {
+        "itemId": "item_101",
+        "quantity": 5,
+        "price": 650,
+        "total": 3250
+      },
+      {
+        "itemId": "item_102",
+        "quantity": 10,
+        "price": 180,
+        "total": 1800
+      }
+    ],
+    "discount": 252.5,
+    "total": 5050,
+    "finalPrice": 4797.5,
+    "createdAt": "2024-05-06T09:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_047",
+    "invoiceNo": "INV-2024-047",
+    "customerId": "cust_010",
+    "description": "Dental supplies",
+    "items": [
+      {
+        "itemId": "item_103",
+        "quantity": 50,
+        "price": 35,
+        "total": 1750
+      },
+      {
+        "itemId": "item_104",
+        "quantity": 100,
+        "price": 15,
+        "total": 1500
+      },
+      {
+        "itemId": "item_105",
+        "quantity": 25,
+        "price": 85,
+        "total": 2125
+      }
+    ],
+    "discount": 268.75,
+    "total": 5375,
+    "finalPrice": 5106.25,
+    "createdAt": "2024-05-08T15:15:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_048",
+    "invoiceNo": "INV-2024-048",
+    "customerId": "cust_006",
+    "description": "Vehicle maintenance tools",
+    "items": [
+      {
+        "itemId": "item_106",
+        "quantity": 8,
+        "price": 450,
+        "total": 3600
+      },
+      {
+        "itemId": "item_107",
+        "quantity": 15,
+        "price": 95,
+        "total": 1425
+      }
+    ],
+    "discount": 251.25,
+    "total": 5025,
+    "finalPrice": 4773.75,
+    "createdAt": "2024-05-10T11:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_049",
+    "invoiceNo": "INV-2024-049",
+    "customerId": "cust_011",
+    "description": "Power tools",
+    "items": [
+      {
+        "itemId": "item_108",
+        "quantity": 10,
+        "price": 380,
+        "total": 3800
+      },
+      {
+        "itemId": "item_109",
+        "quantity": 20,
+        "price": 125,
+        "total": 2500
+      },
+      {
+        "itemId": "item_110",
+        "quantity": 30,
+        "price": 55,
+        "total": 1650
+      }
+    ],
+    "discount": 397.5,
+    "total": 7950,
+    "finalPrice": 7552.5,
+    "createdAt": "2024-05-12T14:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_050",
+    "invoiceNo": "INV-2024-050",
+    "customerId": "cust_001",
+    "description": "Monthly supplies May",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 9,
+        "price": 25.99,
+        "total": 233.91
+      },
+      {
+        "itemId": "item_002",
+        "quantity": 14,
+        "price": 15.5,
+        "total": 217
+      },
+      {
+        "itemId": "item_011",
+        "quantity": 80,
+        "price": 3.5,
+        "total": 280
+      }
+    ],
+    "discount": 36.55,
+    "total": 730.91,
+    "finalPrice": 694.36,
+    "createdAt": "2024-05-15T10:45:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_051",
+    "invoiceNo": "INV-2024-051",
+    "customerId": "cust_015",
+    "description": "Garden supplies",
+    "items": [
+      {
+        "itemId": "item_111",
+        "quantity": 40,
+        "price": 25,
+        "total": 1000
+      },
+      {
+        "itemId": "item_112",
+        "quantity": 50,
+        "price": 12.5,
+        "total": 625
+      },
+      {
+        "itemId": "item_113",
+        "quantity": 100,
+        "price": 4.99,
+        "total": 499
+      }
+    ],
+    "discount": 106.2,
+    "total": 2124,
+    "finalPrice": 2017.8,
+    "createdAt": "2024-05-18T16:20:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_052",
+    "invoiceNo": "INV-2024-052",
+    "customerId": "cust_002",
+    "description": "Computer monitors",
+    "items": [
+      {
+        "itemId": "item_114",
+        "quantity": 25,
+        "price": 350,
+        "total": 8750
+      },
+      {
+        "itemId": "item_115",
+        "quantity": 25,
+        "price": 85,
+        "total": 2125
+      }
+    ],
+    "discount": 543.75,
+    "total": 10875,
+    "finalPrice": 10331.25,
+    "createdAt": "2024-05-20T09:30:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_053",
+    "invoiceNo": "INV-2024-053",
+    "customerId": "cust_018",
+    "description": "Pet supplies",
+    "items": [
+      {
+        "itemId": "item_116",
+        "quantity": 60,
+        "price": 18,
+        "total": 1080
+      },
+      {
+        "itemId": "item_117",
+        "quantity": 40,
+        "price": 25,
+        "total": 1000
+      },
+      {
+        "itemId": "item_118",
+        "quantity": 80,
+        "price": 8.5,
+        "total": 680
+      }
+    ],
+    "discount": 138,
+    "total": 2760,
+    "finalPrice": 2622,
+    "createdAt": "2024-05-22T13:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_054",
+    "invoiceNo": "INV-2024-054",
+    "customerId": "cust_012",
+    "description": "Sewing supplies",
+    "items": [
+      {
+        "itemId": "item_119",
+        "quantity": 30,
+        "price": 45,
+        "total": 1350
+      },
+      {
+        "itemId": "item_120",
+        "quantity": 100,
+        "price": 5.5,
+        "total": 550
+      },
+      {
+        "itemId": "item_121",
+        "quantity": 50,
+        "price": 12,
+        "total": 600
+      }
+    ],
+    "discount": 125,
+    "total": 2500,
+    "finalPrice": 2375,
+    "createdAt": "2024-05-25T15:45:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_055",
+    "invoiceNo": "INV-2024-055",
+    "customerId": "cust_007",
+    "description": "Science lab equipment",
+    "items": [
+      {
+        "itemId": "item_122",
+        "quantity": 15,
+        "price": 280,
+        "total": 4200
+      },
+      {
+        "itemId": "item_123",
+        "quantity": 25,
+        "price": 95,
+        "total": 2375
+      },
+      {
+        "itemId": "item_124",
+        "quantity": 50,
+        "price": 35,
+        "total": 1750
+      }
+    ],
+    "discount": 416.25,
+    "total": 8325,
+    "finalPrice": 7908.75,
+    "createdAt": "2024-05-28T11:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_056",
+    "invoiceNo": "INV-2024-056",
+    "customerId": "cust_013",
+    "description": "Swimming pool maintenance",
+    "items": [
+      {
+        "itemId": "item_125",
+        "quantity": 20,
+        "price": 45,
+        "total": 900
+      },
+      {
+        "itemId": "item_126",
+        "quantity": 10,
+        "price": 120,
+        "total": 1200
+      },
+      {
+        "itemId": "item_127",
+        "quantity": 5,
+        "price": 350,
+        "total": 1750
+      }
+    ],
+    "discount": 192.5,
+    "total": 3850,
+    "finalPrice": 3657.5,
+    "createdAt": "2024-06-01T14:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_057",
+    "invoiceNo": "INV-2024-057",
+    "customerId": "cust_003",
+    "description": "Office plants and planters",
+    "items": [
+      {
+        "itemId": "item_128",
+        "quantity": 30,
+        "price": 55,
+        "total": 1650
+      },
+      {
+        "itemId": "item_129",
+        "quantity": 30,
+        "price": 35,
+        "total": 1050
+      }
+    ],
+    "discount": 135,
+    "total": 2700,
+    "finalPrice": 2565,
+    "createdAt": "2024-06-03T10:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_058",
+    "invoiceNo": "INV-2024-058",
+    "customerId": "cust_008",
+    "description": "Trade show booth materials",
+    "items": [
+      {
+        "itemId": "item_130",
+        "quantity": 2,
+        "price": 1500,
+        "total": 3000
+      },
+      {
+        "itemId": "item_131",
+        "quantity": 5,
+        "price": 350,
+        "total": 1750
+      },
+      {
+        "itemId": "item_132",
+        "quantity": 1000,
+        "price": 1.5,
+        "total": 1500
+      }
+    ],
+    "discount": 312.5,
+    "total": 6250,
+    "finalPrice": 5937.5,
+    "createdAt": "2024-06-05T16:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_059",
+    "invoiceNo": "INV-2024-059",
+    "customerId": "cust_019",
+    "description": "Bakery equipment",
+    "items": [
+      {
+        "itemId": "item_133",
+        "quantity": 2,
+        "price": 2500,
+        "total": 5000
+      },
+      {
+        "itemId": "item_134",
+        "quantity": 3,
+        "price": 850,
+        "total": 2550
+      },
+      {
+        "itemId": "item_135",
+        "quantity": 10,
+        "price": 125,
+        "total": 1250
+      }
+    ],
+    "discount": 440,
+    "total": 8800,
+    "finalPrice": 8360,
+    "createdAt": "2024-06-08T09:15:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_060",
+    "invoiceNo": "INV-2024-060",
+    "customerId": "cust_004",
+    "description": "Cybersecurity software",
+    "items": [
+      {
+        "itemId": "item_136",
+        "quantity": 50,
+        "price": 180,
+        "total": 9000
+      }
+    ],
+    "discount": 450,
+    "total": 9000,
+    "finalPrice": 8550,
+    "createdAt": "2024-06-10T13:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_061",
+    "invoiceNo": "INV-2024-061",
+    "customerId": "cust_014",
+    "description": "Checkout counters",
+    "items": [
+      {
+        "itemId": "item_137",
+        "quantity": 4,
+        "price": 1200,
+        "total": 4800
+      },
+      {
+        "itemId": "item_138",
+        "quantity": 4,
+        "price": 450,
+        "total": 1800
+      }
+    ],
+    "discount": 330,
+    "total": 6600,
+    "finalPrice": 6270,
+    "createdAt": "2024-06-12T15:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_062",
+    "invoiceNo": "INV-2024-062",
+    "customerId": "cust_001",
+    "description": "Monthly supplies June",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 10,
+        "price": 25.99,
+        "total": 259.9
+      },
+      {
+        "itemId": "item_008",
+        "quantity": 22,
+        "price": 12.99,
+        "total": 285.78
+      },
+      {
+        "itemId": "item_012",
+        "quantity": 28,
+        "price": 8.99,
+        "total": 251.72
+      }
+    ],
+    "discount": 39.87,
+    "total": 797.4,
+    "finalPrice": 757.53,
+    "createdAt": "2024-06-15T10:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_063",
+    "invoiceNo": "INV-2024-063",
+    "customerId": "cust_016",
+    "description": "Video production equipment",
+    "items": [
+      {
+        "itemId": "item_139",
+        "quantity": 3,
+        "price": 2200,
+        "total": 6600
+      },
+      {
+        "itemId": "item_140",
+        "quantity": 5,
+        "price": 650,
+        "total": 3250
+      },
+      {
+        "itemId": "item_141",
+        "quantity": 10,
+        "price": 180,
+        "total": 1800
+      }
+    ],
+    "discount": 582.5,
+    "total": 11650,
+    "finalPrice": 11067.5,
+    "createdAt": "2024-06-18T14:15:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_064",
+    "invoiceNo": "INV-2024-064",
+    "customerId": "cust_009",
+    "description": "Vending machine supplies",
+    "items": [
+      {
+        "itemId": "item_142",
+        "quantity": 200,
+        "price": 2.5,
+        "total": 500
+      },
+      {
+        "itemId": "item_143",
+        "quantity": 150,
+        "price": 3,
+        "total": 450
+      },
+      {
+        "itemId": "item_144",
+        "quantity": 100,
+        "price": 4.5,
+        "total": 450
+      }
+    ],
+    "discount": 70,
+    "total": 1400,
+    "finalPrice": 1330,
+    "createdAt": "2024-06-20T11:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_065",
+    "invoiceNo": "INV-2024-065",
+    "customerId": "cust_020",
+    "description": "Jewelry making supplies",
+    "items": [
+      {
+        "itemId": "item_145",
+        "quantity": 50,
+        "price": 35,
+        "total": 1750
+      },
+      {
+        "itemId": "item_146",
+        "quantity": 100,
+        "price": 12.5,
+        "total": 1250
+      },
+      {
+        "itemId": "item_147",
+        "quantity": 200,
+        "price": 5,
+        "total": 1000
+      }
+    ],
+    "discount": 200,
+    "total": 4000,
+    "finalPrice": 3800,
+    "createdAt": "2024-06-22T16:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_066",
+    "invoiceNo": "INV-2024-066",
+    "customerId": "cust_005",
+    "description": "Forklift parts",
+    "items": [
+      {
+        "itemId": "item_148",
+        "quantity": 6,
+        "price": 550,
+        "total": 3300
+      },
+      {
+        "itemId": "item_149",
+        "quantity": 12,
+        "price": 180,
+        "total": 2160
+      }
+    ],
+    "discount": 273,
+    "total": 5460,
+    "finalPrice": 5187,
+    "createdAt": "2024-06-25T09:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_067",
+    "invoiceNo": "INV-2024-067",
+    "customerId": "cust_010",
+    "description": "X-ray equipment",
+    "items": [
+      {
+        "itemId": "item_150",
+        "quantity": 1,
+        "price": 15000,
+        "total": 15000
+      },
+      {
+        "itemId": "item_151",
+        "quantity": 5,
+        "price": 350,
+        "total": 1750
+      }
+    ],
+    "discount": 837.5,
+    "total": 16750,
+    "finalPrice": 15912.5,
+    "createdAt": "2024-06-28T13:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_068",
+    "invoiceNo": "INV-2024-068",
+    "customerId": "cust_011",
+    "description": "Safety equipment",
+    "items": [
+      {
+        "itemId": "item_152",
+        "quantity": 50,
+        "price": 45,
+        "total": 2250
+      },
+      {
+        "itemId": "item_153",
+        "quantity": 100,
+        "price": 25,
+        "total": 2500
+      },
+      {
+        "itemId": "item_154",
+        "quantity": 30,
+        "price": 85,
+        "total": 2550
+      }
+    ],
+    "discount": 365,
+    "total": 7300,
+    "finalPrice": 6935,
+    "createdAt": "2024-07-01T15:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_069",
+    "invoiceNo": "INV-2024-069",
+    "customerId": "cust_017",
+    "description": "Recording studio equipment",
+    "items": [
+      {
+        "itemId": "item_155",
+        "quantity": 4,
+        "price": 1800,
+        "total": 7200
+      },
+      {
+        "itemId": "item_156",
+        "quantity": 8,
+        "price": 450,
+        "total": 3600
+      },
+      {
+        "itemId": "item_157",
+        "quantity": 12,
+        "price": 200,
+        "total": 2400
+      }
+    ],
+    "discount": 660,
+    "total": 13200,
+    "finalPrice": 12540,
+    "createdAt": "2024-07-03T10:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_070",
+    "invoiceNo": "INV-2024-070",
+    "customerId": "cust_006",
+    "description": "Car wash equipment",
+    "items": [
+      {
+        "itemId": "item_158",
+        "quantity": 2,
+        "price": 3500,
+        "total": 7000
+      },
+      {
+        "itemId": "item_159",
+        "quantity": 10,
+        "price": 280,
+        "total": 2800
+      }
+    ],
+    "discount": 490,
+    "total": 9800,
+    "finalPrice": 9310,
+    "createdAt": "2024-07-05T14:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_071",
+    "invoiceNo": "INV-2024-071",
+    "customerId": "cust_015",
+    "description": "Irrigation systems",
+    "items": [
+      {
+        "itemId": "item_160",
+        "quantity": 15,
+        "price": 350,
+        "total": 5250
+      },
+      {
+        "itemId": "item_161",
+        "quantity": 50,
+        "price": 45,
+        "total": 2250
+      },
+      {
+        "itemId": "item_162",
+        "quantity": 100,
+        "price": 12.5,
+        "total": 1250
+      }
+    ],
+    "discount": 437.5,
+    "total": 8750,
+    "finalPrice": 8312.5,
+    "createdAt": "2024-07-08T11:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_072",
+    "invoiceNo": "INV-2024-072",
+    "customerId": "cust_002",
+    "description": "Laptop computers",
+    "items": [
+      {
+        "itemId": "item_163",
+        "quantity": 30,
+        "price": 1200,
+        "total": 36000
+      },
+      {
+        "itemId": "item_164",
+        "quantity": 30,
+        "price": 85,
+        "total": 2550
+      }
+    ],
+    "discount": 1927.5,
+    "total": 38550,
+    "finalPrice": 36622.5,
+    "createdAt": "2024-07-10T16:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_073",
+    "invoiceNo": "INV-2024-073",
+    "customerId": "cust_018",
+    "description": "Pet grooming equipment",
+    "items": [
+      {
+        "itemId": "item_165",
+        "quantity": 5,
+        "price": 850,
+        "total": 4250
+      },
+      {
+        "itemId": "item_166",
+        "quantity": 10,
+        "price": 180,
+        "total": 1800
+      },
+      {
+        "itemId": "item_167",
+        "quantity": 20,
+        "price": 45,
+        "total": 900
+      }
+    ],
+    "discount": 347.5,
+    "total": 6950,
+    "finalPrice": 6602.5,
+    "createdAt": "2024-07-12T09:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_074",
+    "invoiceNo": "INV-2024-074",
+    "customerId": "cust_001",
+    "description": "Monthly supplies July",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 11,
+        "price": 25.99,
+        "total": 285.89
+      },
+      {
+        "itemId": "item_002",
+        "quantity": 16,
+        "price": 15.5,
+        "total": 248
+      },
+      {
+        "itemId": "item_011",
+        "quantity": 90,
+        "price": 3.5,
+        "total": 315
+      }
+    ],
+    "discount": 42.44,
+    "total": 848.89,
+    "finalPrice": 806.45,
+    "createdAt": "2024-07-15T13:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_075",
+    "invoiceNo": "INV-2024-075",
+    "customerId": "cust_012",
+    "description": "Quilting supplies",
+    "items": [
+      {
+        "itemId": "item_168",
+        "quantity": 40,
+        "price": 55,
+        "total": 2200
+      },
+      {
+        "itemId": "item_169",
+        "quantity": 60,
+        "price": 28,
+        "total": 1680
+      }
+    ],
+    "discount": 194,
+    "total": 3880,
+    "finalPrice": 3686,
+    "createdAt": "2024-07-18T15:15:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_076",
+    "invoiceNo": "INV-2024-076",
+    "customerId": "cust_019",
+    "description": "Commercial ovens",
+    "items": [
+      {
+        "itemId": "item_170",
+        "quantity": 3,
+        "price": 4500,
+        "total": 13500
+      },
+      {
+        "itemId": "item_171",
+        "quantity": 6,
+        "price": 850,
+        "total": 5100
+      }
+    ],
+    "discount": 930,
+    "total": 18600,
+    "finalPrice": 17670,
+    "createdAt": "2024-07-20T10:30:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_077",
+    "invoiceNo": "INV-2024-077",
+    "customerId": "cust_007",
+    "description": "Classroom furniture",
+    "items": [
+      {
+        "itemId": "item_172",
+        "quantity": 40,
+        "price": 180,
+        "total": 7200
+      },
+      {
+        "itemId": "item_173",
+        "quantity": 40,
+        "price": 95,
+        "total": 3800
+      },
+      {
+        "itemId": "item_174",
+        "quantity": 10,
+        "price": 450,
+        "total": 4500
+      }
+    ],
+    "discount": 775,
+    "total": 15500,
+    "finalPrice": 14725,
+    "createdAt": "2024-07-22T14:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_078",
+    "invoiceNo": "INV-2024-078",
+    "customerId": "cust_013",
+    "description": "Tennis court equipment",
+    "items": [
+      {
+        "itemId": "item_175",
+        "quantity": 4,
+        "price": 1200,
+        "total": 4800
+      },
+      {
+        "itemId": "item_176",
+        "quantity": 20,
+        "price": 85,
+        "total": 1700
+      },
+      {
+        "itemId": "item_177",
+        "quantity": 50,
+        "price": 25,
+        "total": 1250
+      }
+    ],
+    "discount": 387.5,
+    "total": 7750,
+    "finalPrice": 7362.5,
+    "createdAt": "2024-07-25T11:15:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_079",
+    "invoiceNo": "INV-2024-079",
+    "customerId": "cust_003",
+    "description": "Modular office partitions",
+    "items": [
+      {
+        "itemId": "item_178",
+        "quantity": 25,
+        "price": 350,
+        "total": 8750
+      },
+      {
+        "itemId": "item_179",
+        "quantity": 50,
+        "price": 85,
+        "total": 4250
+      }
+    ],
+    "discount": 650,
+    "total": 13000,
+    "finalPrice": 12350,
+    "createdAt": "2024-07-28T16:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_080",
+    "invoiceNo": "INV-2024-080",
+    "customerId": "cust_008",
+    "description": "Event staging equipment",
+    "items": [
+      {
+        "itemId": "item_180",
+        "quantity": 10,
+        "price": 650,
+        "total": 6500
+      },
+      {
+        "itemId": "item_181",
+        "quantity": 20,
+        "price": 280,
+        "total": 5600
+      },
+      {
+        "itemId": "item_182",
+        "quantity": 15,
+        "price": 180,
+        "total": 2700
+      }
+    ],
+    "discount": 740,
+    "total": 14800,
+    "finalPrice": 14060,
+    "createdAt": "2024-08-01T09:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_081",
+    "invoiceNo": "INV-2024-081",
+    "customerId": "cust_020",
+    "description": "Watch repair tools",
+    "items": [
+      {
+        "itemId": "item_183",
+        "quantity": 15,
+        "price": 180,
+        "total": 2700
+      },
+      {
+        "itemId": "item_184",
+        "quantity": 30,
+        "price": 55,
+        "total": 1650
+      },
+      {
+        "itemId": "item_185",
+        "quantity": 50,
+        "price": 25,
+        "total": 1250
+      }
+    ],
+    "discount": 280,
+    "total": 5600,
+    "finalPrice": 5320,
+    "createdAt": "2024-08-03T13:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_082",
+    "invoiceNo": "INV-2024-082",
+    "customerId": "cust_004",
+    "description": "Data center cooling systems",
+    "items": [
+      {
+        "itemId": "item_186",
+        "quantity": 4,
+        "price": 8500,
+        "total": 34000
+      },
+      {
+        "itemId": "item_187",
+        "quantity": 10,
+        "price": 450,
+        "total": 4500
+      }
+    ],
+    "discount": 1925,
+    "total": 38500,
+    "finalPrice": 36575,
+    "createdAt": "2024-08-05T15:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_083",
+    "invoiceNo": "INV-2024-083",
+    "customerId": "cust_014",
+    "description": "Shopping carts",
+    "items": [
+      {
+        "itemId": "item_188",
+        "quantity": 50,
+        "price": 120,
+        "total": 6000
+      },
+      {
+        "itemId": "item_189",
+        "quantity": 20,
+        "price": 85,
+        "total": 1700
+      }
+    ],
+    "discount": 385,
+    "total": 7700,
+    "finalPrice": 7315,
+    "createdAt": "2024-08-08T10:45:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_084",
+    "invoiceNo": "INV-2024-084",
+    "customerId": "cust_009",
+    "description": "Industrial refrigerators",
+    "items": [
+      {
+        "itemId": "item_190",
+        "quantity": 6,
+        "price": 3200,
+        "total": 19200
+      },
+      {
+        "itemId": "item_191",
+        "quantity": 4,
+        "price": 1800,
+        "total": 7200
+      }
+    ],
+    "discount": 1320,
+    "total": 26400,
+    "finalPrice": 25080,
+    "createdAt": "2024-08-10T14:15:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_085",
+    "invoiceNo": "INV-2024-085",
+    "customerId": "cust_016",
+    "description": "Drone photography equipment",
+    "items": [
+      {
+        "itemId": "item_192",
+        "quantity": 5,
+        "price": 2500,
+        "total": 12500
+      },
+      {
+        "itemId": "item_193",
+        "quantity": 10,
+        "price": 350,
+        "total": 3500
+      },
+      {
+        "itemId": "item_194",
+        "quantity": 20,
+        "price": 85,
+        "total": 1700
+      }
+    ],
+    "discount": 885,
+    "total": 17700,
+    "finalPrice": 16815,
+    "createdAt": "2024-08-12T11:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_086",
+    "invoiceNo": "INV-2024-086",
+    "customerId": "cust_001",
+    "description": "Monthly supplies August",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 12,
+        "price": 25.99,
+        "total": 311.88
+      },
+      {
+        "itemId": "item_002",
+        "quantity": 18,
+        "price": 15.5,
+        "total": 279
+      },
+      {
+        "itemId": "item_008",
+        "quantity": 25,
+        "price": 12.99,
+        "total": 324.75
+      }
+    ],
+    "discount": 45.78,
+    "total": 915.63,
+    "finalPrice": 869.85,
+    "createdAt": "2024-08-15T16:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_087",
+    "invoiceNo": "INV-2024-087",
+    "customerId": "cust_005",
+    "description": "Pallet jacks",
+    "items": [
+      {
+        "itemId": "item_195",
+        "quantity": 8,
+        "price": 850,
+        "total": 6800
+      },
+      {
+        "itemId": "item_196",
+        "quantity": 16,
+        "price": 180,
+        "total": 2880
+      }
+    ],
+    "discount": 484,
+    "total": 9680,
+    "finalPrice": 9196,
+    "createdAt": "2024-08-18T09:15:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_088",
+    "invoiceNo": "INV-2024-088",
+    "customerId": "cust_010",
+    "description": "Ultrasound equipment",
+    "items": [
+      {
+        "itemId": "item_197",
+        "quantity": 2,
+        "price": 18000,
+        "total": 36000
+      },
+      {
+        "itemId": "item_198",
+        "quantity": 8,
+        "price": 550,
+        "total": 4400
+      }
+    ],
+    "discount": 2020,
+    "total": 40400,
+    "finalPrice": 38380,
+    "createdAt": "2024-08-20T13:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_089",
+    "invoiceNo": "INV-2024-089",
+    "customerId": "cust_011",
+    "description": "Scaffolding equipment",
+    "items": [
+      {
+        "itemId": "item_199",
+        "quantity": 20,
+        "price": 450,
+        "total": 9000
+      },
+      {
+        "itemId": "item_200",
+        "quantity": 40,
+        "price": 85,
+        "total": 3400
+      }
+    ],
+    "discount": 620,
+    "total": 12400,
+    "finalPrice": 11780,
+    "createdAt": "2024-08-22T15:00:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_090",
+    "invoiceNo": "INV-2024-090",
+    "customerId": "cust_015",
+    "description": "Greenhouse supplies",
+    "items": [
+      {
+        "itemId": "item_201",
+        "quantity": 5,
+        "price": 2500,
+        "total": 12500
+      },
+      {
+        "itemId": "item_202",
+        "quantity": 30,
+        "price": 180,
+        "total": 5400
+      },
+      {
+        "itemId": "item_203",
+        "quantity": 100,
+        "price": 35,
+        "total": 3500
+      }
+    ],
+    "discount": 1070,
+    "total": 21400,
+    "finalPrice": 20330,
+    "createdAt": "2024-08-25T10:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "cancelled"
+  },
+  {
+    "id": "sale_091",
+    "invoiceNo": "INV-2024-091",
+    "customerId": "cust_017",
+    "description": "DJ equipment",
+    "items": [
+      {
+        "itemId": "item_204",
+        "quantity": 4,
+        "price": 1200,
+        "total": 4800
+      },
+      {
+        "itemId": "item_205",
+        "quantity": 6,
+        "price": 650,
+        "total": 3900
+      },
+      {
+        "itemId": "item_206",
+        "quantity": 10,
+        "price": 280,
+        "total": 2800
+      }
+    ],
+    "discount": 575,
+    "total": 11500,
+    "finalPrice": 10925,
+    "createdAt": "2024-08-28T14:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_092",
+    "invoiceNo": "INV-2024-092",
+    "customerId": "cust_006",
+    "description": "Tire changing equipment",
+    "items": [
+      {
+        "itemId": "item_207",
+        "quantity": 3,
+        "price": 3500,
+        "total": 10500
+      },
+      {
+        "itemId": "item_208",
+        "quantity": 5,
+        "price": 850,
+        "total": 4250
+      }
+    ],
+    "discount": 737.5,
+    "total": 14750,
+    "finalPrice": 14012.5,
+    "createdAt": "2024-09-01T11:45:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_093",
+    "invoiceNo": "INV-2024-093",
+    "customerId": "cust_012",
+    "description": "Embroidery machines",
+    "items": [
+      {
+        "itemId": "item_209",
+        "quantity": 6,
+        "price": 2200,
+        "total": 13200
+      },
+      {
+        "itemId": "item_210",
+        "quantity": 20,
+        "price": 125,
+        "total": 2500
+      }
+    ],
+    "discount": 785,
+    "total": 15700,
+    "finalPrice": 14915,
+    "createdAt": "2024-09-03T16:15:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_094",
+    "invoiceNo": "INV-2024-094",
+    "customerId": "cust_018",
+    "description": "Veterinary supplies",
+    "items": [
+      {
+        "itemId": "item_211",
+        "quantity": 40,
+        "price": 85,
+        "total": 3400
+      },
+      {
+        "itemId": "item_212",
+        "quantity": 60,
+        "price": 45,
+        "total": 2700
+      },
+      {
+        "itemId": "item_213",
+        "quantity": 100,
+        "price": 18.5,
+        "total": 1850
+      }
+    ],
+    "discount": 397.5,
+    "total": 7950,
+    "finalPrice": 7552.5,
+    "createdAt": "2024-09-05T09:30:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_095",
+    "invoiceNo": "INV-2024-095",
+    "customerId": "cust_019",
+    "description": "Pizza making equipment",
+    "items": [
+      {
+        "itemId": "item_214",
+        "quantity": 4,
+        "price": 1800,
+        "total": 7200
+      },
+      {
+        "itemId": "item_215",
+        "quantity": 8,
+        "price": 450,
+        "total": 3600
+      },
+      {
+        "itemId": "item_216",
+        "quantity": 15,
+        "price": 180,
+        "total": 2700
+      }
+    ],
+    "discount": 675,
+    "total": 13500,
+    "finalPrice": 12825,
+    "createdAt": "2024-09-08T13:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "partially_paid"
+  },
+  {
+    "id": "sale_096",
+    "invoiceNo": "INV-2024-096",
+    "customerId": "cust_007",
+    "description": "Library management system",
+    "items": [
+      {
+        "itemId": "item_217",
+        "quantity": 1,
+        "price": 8500,
+        "total": 8500
+      },
+      {
+        "itemId": "item_218",
+        "quantity": 5,
+        "price": 350,
+        "total": 1750
+      }
+    ],
+    "discount": 512.5,
+    "total": 10250,
+    "finalPrice": 9737.5,
+    "createdAt": "2024-09-10T15:30:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_097",
+    "invoiceNo": "INV-2024-097",
+    "customerId": "cust_013",
+    "description": "Yoga studio equipment",
+    "items": [
+      {
+        "itemId": "item_219",
+        "quantity": 50,
+        "price": 45,
+        "total": 2250
+      },
+      {
+        "itemId": "item_220",
+        "quantity": 30,
+        "price": 85,
+        "total": 2550
+      },
+      {
+        "itemId": "item_221",
+        "quantity": 20,
+        "price": 120,
+        "total": 2400
+      }
+    ],
+    "discount": 360,
+    "total": 7200,
+    "finalPrice": 6840,
+    "createdAt": "2024-09-12T10:00:00.000Z",
+    "createdBy": "user_002",
+    "paymentStatus": "fully_paid"
+  },
+  {
+    "id": "sale_098",
+    "invoiceNo": "INV-2024-098",
+    "customerId": "cust_001",
+    "description": "Monthly supplies September",
+    "items": [
+      {
+        "itemId": "item_001",
+        "quantity": 13,
+        "price": 25.99,
+        "total": 337.87
+      },
+      {
+        "itemId": "item_002",
+        "quantity": 20,
+        "price": 15.5,
+        "total": 310
+      },
+      {
+        "itemId": "item_011",
+        "quantity": 95,
+        "price": 3.5,
+        "total": 332.5
+      }
+    ],
+    "discount": 49.02,
+    "total": 980.37,
+    "finalPrice": 931.35,
+    "createdAt": "2024-09-15T14:45:00.000Z",
+    "createdBy": "user_001",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_099",
+    "invoiceNo": "INV-2024-099",
+    "customerId": "cust_020",
+    "description": "Diamond cutting tools",
+    "items": [
+      {
+        "itemId": "item_222",
+        "quantity": 10,
+        "price": 850,
+        "total": 8500
+      },
+      {
+        "itemId": "item_223",
+        "quantity": 25,
+        "price": 280,
+        "total": 7000
+      },
+      {
+        "itemId": "item_224",
+        "quantity": 50,
+        "price": 95,
+        "total": 4750
+      }
+    ],
+    "discount": 1012.5,
+    "total": 20250,
+    "finalPrice": 19237.5,
+    "createdAt": "2024-09-18T11:15:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  },
+  {
+    "id": "sale_100",
+    "invoiceNo": "INV-2024-100",
+    "customerId": "cust_003",
+    "description": "Standing desks",
+    "items": [
+      {
+        "itemId": "item_225",
+        "quantity": 30,
+        "price": 650,
+        "total": 19500
+      },
+      {
+        "itemId": "item_226",
+        "quantity": 30,
+        "price": 180,
+        "total": 5400
+      }
+    ],
+    "discount": 1245,
+    "total": 24900,
+    "finalPrice": 23655,
+    "createdAt": "2024-09-20T16:00:00.000Z",
+    "createdBy": "user_003",
+    "paymentStatus": "pending"
+  }
+]
